@@ -1094,15 +1094,15 @@ Benötigtes Material aus dem Kit:
 
 | Stk | Benennung                                                 | Teilenummer (*tbc)                                     |
 | --- | --------------------------------------------------------- | ------------------------------------------------------ | 
-| 1   | 3D gedruckte Basis                                        | M2S-01A Base.step                 | 
-| 1   | 3D gedruckter Batteriehalter                              | M2S-07A Battery holder.step        |
-| 1   | 3D gedruckter Halter für Greifer und Kopf                 | M2S-02A Servo Bracket.step|
+| 1   | 3D gedruckte Basis                                        | M2S-01A Base.step                                      | 
+| 1   | 3D gedruckter Batteriehalter                              | M2S-07A Battery holder.step                            |
+| 1   | 3D gedruckter Halter für Greifer und Kopf                 | M2S-02A Servo Bracket.step                             |
 | 1   | Basisprint                                                | aus Kit                                                |
 | 4   | Pololu 100:1 Getriebemotoren HP 6V <br> mit Federkontakten| aus Kit                                                | 
 | 3   | Schrauben für Befestigung Halter                          | *tbd*                                                  |
 | 2   | Schrauben für Befestigung  Basisprint                     | Kreuzschlitzschraube M2x5                              |
 | 2   | Schrauben für Befestigung  Basisprint inkl. Batteriehalter| Kreuzschlitzschraube M2x8                              |
-| 4   | Räder 32mm (Bohrung Motorwelle Ø3mm, max.Ø 50mm)          | [Link](https://www.robot-maker.com/shop/elements-mecaniques/171-roue-32mm-171.html?)        | 
+| 4   | Räder 32mm (Bohrung Motorwelle Ø3mm, max.Ø 50mm)          | aus Kit                                                | 
 | 1   | Batterie 2S                                               | aus Kit                                                | 
 
 Hinweis: Die Bilder zeigen In-6kt Schrauben für die Befestigung des Halter Greifer und Kopf. Das dürfen natürlich auch Kreuzschlitzschrauben sein.
@@ -1134,8 +1134,8 @@ Benötigtes Material aus dem Kit:
 | --- | --------------------------------------------------------- | ------------------------------------------------------ | 
 | 1   | Seitenplatte links                                        | Seite mit Aufdruck botkins.ch                          | 
 | 1   | Seitenplatte rechts                                       | Seite mit Aufdruck On/Off                              |
-| 1   | Rapsberry Pi 3B+                                          | Siehe Beschreibung oben                                                |
-| 1   | microSD ca. 16GB inkl. Programm drauf                     | Programmbeschreibung oben                     |
+| 1   | Rapsberry Pi 3B+                                          | Siehe Beschreibung oben                                |
+| 1   | microSD ca. 16GB inkl. Programm drauf                     | Programmbeschreibung oben                              |
 | 1   | Verbinderleiste                                           | aus Kit                                                |
 | 1   | Deckprint                                                 | aus Kit                                                | 
 | 4   | Schrauben für Befestigung Pi                              | M2.5x6                                                 |
@@ -1146,11 +1146,11 @@ Benötigtes Material aus dem Kit:
 | 2   | Schrauben zur Befestigung des Lautsprechers               | M2x6                                                   |
 | 2   | Distanzbolzen zur Befestigung des Lautsprechers           | M2x5 M-F                                               |
 | 2   | Muttern zur Befestigung des Lautsprechers                 | M2                                                     |
-| 1   | Verbindungskabel Deckprint zur Kamera                     | Flachbandkabel aus Kit                                    |
+| 1   | Verbindungskabel Deckprint zur Kamera                     | Flachbandkabel aus Kit                                 |
 | 1   | Mikrophon                                                 | aus Kit                                                |
-| 1   | gedruckte Pinabdeckung und Auffahrschutz 4G Stick         | M2S-10A Pin Cover.step                                                  |
+| 1   | gedruckte Pinabdeckung und Auffahrschutz 4G Stick         | M2S-10A Pin Cover.step                                 |
 | 1*  | 4G/LTE Stick                                              | *tbd*                                                  |
-| 1   | 90° USB Winkelstecker für 4G/LTE Stick                    | aus Kit                                                 |
+| 1   | 90° USB Winkelstecker für 4G/LTE Stick                    | aus Kit                                                |
 | 1   | Drehlicht                                                 | aus Kit                                                | 
 
 *Optinale Teile
@@ -1229,7 +1229,7 @@ Benötigtes Material aus dem Kit:
 | --- | --------------------------------------------------------- | ----------------------------------------- | 
 | 1   | 3D gedruckter Kopf                                        | M2S-04A Head.step                         | 
 | 1   | 3D gedruckter Halter für Greifer und Kopf                 | M2S-03A Gripper Servo Bracket.step        |
-| 1   | 3D gedruckter Halter für Kopf                             | M2S-05A Head U Bracket.step               |
+| 1   | 3D gedruckter Halter für Kopf                             | M2S-05B Head U Bracket.step               |
 | 1   | 3D gedruckter Greifarm rechts                             | M2S-08A Gripper Finger Left.step          |
 | 1   | 3D gedruckter Greifarm links                              | M2S-09A Gripper Finger Right.step         |
 | 1   | Kamera                                                    | aus Kit                                   |
@@ -1241,7 +1241,7 @@ Benötigtes Material aus dem Kit:
 | 4   | 6kt-Mutter Kunststoff für Befestigung  Kamera an Kopf     | M2                                        |
 | 6   | Schrauben für Befestigung  Servos an Druckteilen          | Kreuzschlitzschraube M2x14                |
 | 2   | Schrauben für Befestigung Servo Kopfschütteln an Halter   | Kreuzschlitzschraube M2x5                 |
-| 2   | Schrauben für Befestigung Greifarme am Halter für Greifer| Kreuzschlitzschraube M2x12                 |
+| 2   | Schrauben für Befestigung Greifarme am Halter für Greifer | Kreuzschlitzschraube M2x12                |
 | 2   | Schrauben für Befestigung Servo Greifer an Halter         | Kreuzschlitzschraube M2x5                 |
 
 Hinweis zu den Schrauben: Wir schlagen Kreuzschlitzschrauben vor, weil deren Kopfhöhe kleiner ist als bei anderen Antrieben. Aber andere Schrauben können auch verwendet werden. Auf einigen Bildern haben wir andere Schrauben verwendet.
