@@ -1169,7 +1169,13 @@ Die im Übersichtsbild rot eingekreisten Löcher verwenden, Distanzbolzen M2.5x5
 
 <img src="2S/images/top3.jpg" alt="Pin Cover Top Print" style="width: 49%"/>
 
-Servoverlängerungskabel (Spannungsversorgung Kameraprint) auf der Unterseite des Deckpins in Anschluss 12 einstecken. Gelb ist das Signalkabel, Rot + und Braun GND.
+Servoverlängerungskabel (Spannungsversorgung Kameraprint) auf der Unterseite des Deckpins in Anschluss 9 einstecken. Gelb ist das Signalkabel, Rot + und Braun GND. Beim Print entspricht "S"=Signal, "V"= +5V und "G"=GND
+Einstecken:
+| Pin Kameraprint | Pin Deckprint Unterseite  | 
+| --------------- | ------------------------- | 
+| G               | GND                       | 
+| V               | 5V                        |
+| S               | 9                         |
 
 <img src="2S/images/top4.jpg" alt="Camera Cable" style="width: 49%"/>
 
@@ -1225,7 +1231,7 @@ Zuerst wird die Greifer und Kopf Baugruppe zusammengesetzt. Diese wird dann in d
 
 Benötigtes Material aus dem Kit:
 
-| Stk | Benennung                                                 | Teilenummer (*tbc)                                     |
+| Stk | Benennung                                                 | Teilenummer (*tbc)                        |
 | --- | --------------------------------------------------------- | ----------------------------------------- | 
 | 1   | 3D gedruckter Kopf                                        | M2S-04A Head.step                         | 
 | 1   | 3D gedruckter Halter für Greifer und Kopf                 | M2S-03A Gripper Servo Bracket.step        |
@@ -1234,6 +1240,7 @@ Benötigtes Material aus dem Kit:
 | 1   | 3D gedruckter Greifarm links                              | M2S-09A Gripper Finger Right.step         |
 | 1   | Kamera                                                    | aus Kit                                   |
 | 1   | Kamera-Print mit IR LEDS                                  | aus Kit                                   |
+| 1   | Servoverlängerung 20cm für Kameraprint zu GPIO9           | aus Kit                                   |
 | 3   | Servohörner einseitig                                     | aus Zubehör Servos                        |
 | 1   | Servohorn zweiseitig                                      | aus Zubehör Servos                        |
 | 4   | Servos                                                    | 9g                                        |
@@ -1255,6 +1262,8 @@ Die Kamera mit den Schrauben durch den Print mit den IR LED Stecken, Kamera und 
 Nun Kamera und IR-LED Print mit den vier Schrauben am gedruckten Kopf befestigen.
 
 <img src="2S/images/cam2.jpg" alt="Kamera an Kopf befestigen" style="width: 49%"/> 
+
+Die Stromversorgung der Infrarot-LED geschieht über ein 3-poliges Servokabel F-F, 20cm. Sie Punkt weiter oben
 
 
 ### Nicken
