@@ -398,7 +398,7 @@ Klicke auf der Vigibot Seite -> `Management` -> Werkzeug-Symbol (Remote controll
         "SCALEMIN": -180,
         "SCALEMAX": 180,
         "MIN": -55,
-        "MAX": 55,
+        "MAX": 70,
         "CLAMPMIN": -40,
         "CLAMPMAX": 20,
         "SIGNED": true,
@@ -549,8 +549,8 @@ Klicke auf der Vigibot Seite -> `Management` -> Zahnradsymbol (Hardware configur
         "Floating"
       ],
       "INS": [
-        -135,
-        135
+        -90,
+        90
       ],
       "OUTS": [
         500,
