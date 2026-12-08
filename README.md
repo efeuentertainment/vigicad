@@ -677,10 +677,10 @@ Klicke auf der Vigibot Seite -> `Management` -> Zahnradsymbol (Hardware configur
         100
       ],
       "OUTS": [
-        -100,
+        -50,
         -1,
         1,
-        100
+        50
       ],
       "BACKSLASH": 0,
       "COMMANDS16": [],
@@ -717,10 +717,10 @@ Klicke auf der Vigibot Seite -> `Management` -> Zahnradsymbol (Hardware configur
         100
       ],
       "OUTS": [
-        -100,
+        -50,
         -1,
         1,
-        100
+        50
       ],
       "BACKSLASH": 0,
       "COMMANDS16": [],
@@ -757,10 +757,10 @@ Klicke auf der Vigibot Seite -> `Management` -> Zahnradsymbol (Hardware configur
         100
       ],
       "OUTS": [
-        -100,
+        -50,
         -1,
         1,
-        100
+        50
       ],
       "BACKSLASH": 0,
       "COMMANDS16": [],
@@ -797,10 +797,10 @@ Klicke auf der Vigibot Seite -> `Management` -> Zahnradsymbol (Hardware configur
         100
       ],
       "OUTS": [
-        -100,
+        -50,
         -1,
         1,
-        100
+        50
       ],
       "BACKSLASH": 0,
       "COMMANDS16": [],
@@ -1061,22 +1061,22 @@ Klicke auf der Vigibot Seite -> `Management` -> Zahnradsymbol (Hardware configur
   ],
   "COMMANDS8": [
     {
-      "RAMPUP": 0,
-      "RAMPDOWN": 0,
-      "RAMPINIT": 0,
-      "FAILSAFE": true,
-      "SLEEP": true
-    },
-    {
-      "RAMPUP": 15,
-      "RAMPDOWN": 15,
+      "RAMPUP": 5,
+      "RAMPDOWN": 3,
       "RAMPINIT": 15,
       "FAILSAFE": true,
       "SLEEP": true
     },
     {
-      "RAMPUP": 15,
-      "RAMPDOWN": 15,
+      "RAMPUP": 5,
+      "RAMPDOWN": 3,
+      "RAMPINIT": 15,
+      "FAILSAFE": true,
+      "SLEEP": true
+    },
+    {
+      "RAMPUP": 5,
+      "RAMPDOWN": 1,
       "RAMPINIT": 15,
       "FAILSAFE": true,
       "SLEEP": true
