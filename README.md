@@ -100,7 +100,14 @@ Füge deinen Roboter bei Vigibot ganz einfach hinzu.
 Du benötigst: einen Rapsery Pi (empfohlen 3B+), eine 16 oder 32 GB microSD Karte, eine Spannungsversorgung für den Pi, die Kamera mit dem passenden Kabel.
 Mit wenigen einfachen Schritten kannst du deine Kamera auf [vigibot.com](https://www.vigibot.com/) live schalten:
 
-* Erstelle auf [vigibot.com](https://www.vigibot.com/) einen Account gemäss den Beschreibungen vom Dokument /Hardware_Design/Overview_Onboarding_Makers.md auf der Botkins Cloud.
+Hinweis: wenn du von botkins ein Kit erhalten hast, haben wir für dich bereits einen Account eingerichtet, den Roboter konfiguriert und die SD Card bereits beschrieben. Der Roboter ist ausserdem ready für WLAN Verbindung.
+Willst du selber konfigurieren, gehe wie folgt vor:
+<details>
+<summary>[Vigibot Account erstellen]</summary>
+* Erstelle auf [vigibot.com](https://www.vigibot.com/) einen Account. Klicke dazu oben links auf Log in, dann auf Register. Entscheide dich für einen Namen und ein Passwort. Das brauchst du gleich noch mal.
+* Nachdem du den Aktivierungslink erhalten und bestätigt hast, logge dich bei vigibot.com ein.
+* Gehe zu Management und füge einen Roboter hinzu. Verwende den gleichen Namen und das gleiche Passwort. Hinweis: Pro Account können mehrere Roboter registriert sein. In der Regel ist bei botkins ein Account = ein Roboterli.
+ 
 * Lade das Image runter: [vigimage.img.zip](https://www.botkins.ch/vigimage.img.zip) und entpacke die ZIP-Datei.
 * Um die Image-Datei auf deine microSD Karte schreiben zu können, musst du diese mit dem PC verbinden (Kartenleser) und ein Tool zum Schreiben verwenden. Wir empfehlen den Raspberry Pi Imager oder Balena Etcher. Runterladen, installieren.
 * Andere Tools wie das HDD Raw Copy Tool oder win32diskImager gehen auch. ApplePiBacker (Mac).
@@ -108,15 +115,17 @@ Mit wenigen einfachen Schritten kannst du deine Kamera auf [vigibot.com](https:/
 * Nach dem Ausführen des Pi Imager musst du das Modell des Pis auswählen, bei uns meist 3B+. Unter Betriebssystem wählst du zuunterst „Eigenes Image auswählen“, suchst das vigimage.img und wählst es aus. Dann wählst du die SD Karte als Zielmedium und bestätigst eine allfällige Überschreibewarnung. Starte den Schreibvorgang. Das dauert nun je nach Schreibgeschwindigkeit der Karte einige Minuten.
 * Wenn das gemacht ist, öffne den /boot Ordner deiner SD Card. Windows: Sollte im Explorer der /boot Ordner nicht erscheinen, Drücke Win+R und gibt diskmgmt.msc ein. So gelangst du in die Datenträgerverwaltung. Wenn dort eine 100MB Partition gelistet ist, gib ihr über Rechtsklick > Laufwerkbuchstabe und -pfade ändern einen noch freien Buchstaben.
 * Ändere die Datei "robot.json" gemäss dem zuvor gewählten Roboternamen und Roboterpasswort. ( Ändere den „Demo”-Benutzernamen und das „Standard”-Passwort)
-* Installiere die SD-Karte im Raspberry Pi mit der installierten Kamera und schalte ihn dann ein (aufgrund des Kompilierungsprozesses dauert der erste Start einige Minuten, bevor der Roboter auf der Website erscheint (bis zu 30 Minuten): Schalte den Raspberry Pi während dieser Zeit nicht aus).
+* Installiere die SD-Karte im Raspberry Pi mit der installierten Kamera und allen verbundenen Servos (Aufbau mit Baseplate und Motoren) und schalte ihn dann ein (aufgrund des Kompilierungsprozesses dauert der erste Start bis zu 30 Minuten, bevor der Roboter auf der Website erscheint: Schalte den Raspberry Pi während dieser Zeit nicht aus.
 
-Falls du auf den Pi zugreifen willst:
-
+Falls du auf den Pi zugreifen willst (nicht nötig für die Standard-Installation):
+<details>
 *	Der Pi und dein PC müssen in gleichen Netzwerk sein. Finde die IP Adresse des Pi raus (Verbindung über deinen Router (häufig hat der Router die IP 192.168.1.1) > Verbundene Geräte oder nutze eine App wie "Fing")
 *	Win+R > „Powershell“ > Ausführen öffnet das Terminal
 *	Gib im Fenster ein: ssh pi\@IP-ADRESSE (Ersetze die Adresse mit der Adresse des Pi, zB 192.168.1.146)
 *	Das Terminal wird dich fragen, ob du sicher bist, eine Verbindung herstellen zu wollen. Schreibe „yes“ und bestätige
 *	Standartmässig ist das Passwort „raspberry“.
+</details>
+</details>
 
 LTE/4G Mobile Data Stick:
 
@@ -127,7 +136,7 @@ LTE/4G Mobile Data Stick:
 ## 4.2 Vigibot Online Konfiguration
 
 ### Konfiguration der Fernsteuerung über Vigibot
-
+Logge dich auf vigibot.com mit dem Roboternamen und Passwort ein. Hast du noch keinen Roboter hinzugefügt, klicke auf 
 Klicke auf der Vigibot Seite -> `Management` -> Werkzeug-Symbol (Remote controller configuration) -> `Modifications made` -> Wechsle von `Form` zu `Text` -> ersetze die `{}` mit dem folgenden Code:
 
 <details>
@@ -1209,13 +1218,13 @@ Nun kann der Roboter zum ersten Mal eingeschaltet werden! Es dauert etwa 30s, da
 Verbindest du den Roboter zum ersten Mal mit einem WLAN, muss er dessen Passwort kennen. Bei den Botkins-Sets haben wir ein Programm vorinstalliert, dass dir das Verbinden vereinfacht. Vorgehen:
 * Roboter einschalten
 * 30s warten
-* Auf einem Smartphone oder Tablet die verfügbaren WLAN suchen und nach `BotkinsAP` suchen. Das Passwort lautet `03Sessel`.
-* Nun kannst du dich anmelden, wenn du den Browser öffnest, sollte eine Seite öffnen, in der du die verfügbaren WLAN auswählen und das Passwort des gewünschten WLANS eingeben kannst.
+* Auf einem Smartphone oder Tablet die verfügbaren WLAN suchen und nach `BotkinsAP` suchen. Das Passwort lautet `03Sessel`. Sollte das 'Vigibot Wifi' erscheinen, ist das Passwort '64robots'
+* Nun kannst du dich anmelden. Wenn du den Browser öffnest, sollte eine Seite öffnen, in der du die verfügbaren WLAN auswählen und das Passwort des gewünschten WLANS eingeben kannst.
 * Hast du das erledigt, werden diese Zugangsdaten im Roboter gespeichert und stehen beim nächsten Mal im gleichen Netz wieder zur Verfügung. Das funktioniert auch mit einem Hotspot eines anderen Smartphones.
 
 <img src="2S/images/balena.jpg" alt="Balena Startseite" style="width: 49%"/>
 
-Nun kannst du dich auf Vigibot mit dem Account des Roboters einloggen und herumfahren.
+Nun kannst du dich auf Vigibot mit dem Account des Roboters einloggen und herumfahren (Dazu musst du vorher die Schritte in Kapitel 4.2 durchgeführt und den Roboter konfiguriert haben). Nach dem Einloggen musst du deinen Roboter noch auswählen, damit er von blau (Schlafmodus) zu grün (Aktiv) schaltet. 
 
 Hier die Erklärung der Standardbedienelemente:
 
