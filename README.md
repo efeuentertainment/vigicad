@@ -1108,7 +1108,7 @@ Benötigtes Material aus dem Kit:
 | 1   | 3D gedruckter Halter für Greifer und Kopf                 | M2S-02A Servo Bracket.step                             |
 | 1   | Basisprint                                                | aus Kit                                                |
 | 4   | Pololu 100:1 Getriebemotoren HP 6V <br> mit Federkontakten| aus Kit                                                | 
-| 3   | Schrauben für Befestigung Halter                          | *tbd*                                                  |
+| 3   | Schrauben für Befestigung Batteriehalter                  | Kreuzschlitzschraube M2x10                             |
 | 2   | Schrauben für Befestigung  Basisprint                     | Kreuzschlitzschraube M2x5                              |
 | 2   | Schrauben für Befestigung  Basisprint inkl. Batteriehalter| Kreuzschlitzschraube M2x8                              |
 | 4   | Räder 32mm (Bohrung Motorwelle Ø3mm, max.Ø 50mm)          | aus Kit                                                | 
@@ -1120,12 +1120,12 @@ Einlegen der vier Motoren in die Vertiefungen in der Basis, Pins gegen oben
 
 <img src="2S/images/base1.jpg" alt="Übersicht Motorplatte" style="width: 49%"/> <br>
 
-Halter Greifer und Kopf in Aussparung einlegen, Basisprint auflegen.
+Halter Greifer und Kopf in Aussparung einlegen, Basisprint auflegen. Vorne ist dort, wo in der Basis die Vertiefung ist, im Print da, wo der USB-C Anschluss ist.
 Halter Greifer und Kopf mit drei Schrauben befestigen, Batteriehalter Basisprint mit 2x  M2x8 Schrauben befestigen, Basisprint mit zwei weiteren M2x5 befestigen. Zusätzlich kann hinten noch eine Schraube M2x5 verbaut werden (siehe Bild).
 
 <img src="2S/images/base2.jpg" alt="Übersicht Motorplatte" style="width: 49%"/> <br>
 
-Die Räder können aufgesteckt, der Akku eingesteckt und im Batteriehalter platziert werden.
+Die Räder können aufgesteckt, der Akku eingesteckt und im Batteriehalter platziert werden. Kabel der Batterie nach hinten, Kabel so biegen, dass es eingesteckt werden kann und in der Höhe nicht über die Batterie hinausragt.
 
 <img src="2S/images/base3.jpg" alt="Übersicht Motorplatte" style="width: 49%"/> <br>
 
@@ -1158,7 +1158,7 @@ Benötigtes Material aus dem Kit:
 | 1   | Verbindungskabel Deckprint zur Kamera                     | Flachbandkabel aus Kit                                 |
 | 1   | Mikrophon                                                 | aus Kit                                                |
 | 1   | gedruckte Pinabdeckung und Auffahrschutz 4G Stick         | M2S-10A Pin Cover.step                                 |
-| 1*  | 4G/LTE Stick                                              | *tbd*                                                  |
+| 1*  | 4G/LTE Stick                                              | aus Kit, ZTE MF79U                                     |
 | 1   | 90° USB Winkelstecker für 4G/LTE Stick                    | aus Kit                                                |
 | 1   | Drehlicht                                                 | aus Kit                                                | 
 
@@ -1169,14 +1169,16 @@ Benötigtes Material aus dem Kit:
 
 Hinweis: Das Drehlicht fehlt auf dem Bild
 
-Distanzbolzen für Lautsprecher montieren: M2x5 M-F Distanzbolzen von oben durch die Löcher stecken, von unten mit Mutter sichern. Kabel durch Ausschnitt stecken, Lautsprecher mit Membran nach unten (Schutz) montieren. Lautsprecherkabel mit dem Print verbinden, auf Polarität achten. Rot ist +, Schwarz-.
+Distanzbolzen für Lautsprecher montieren: M2x5 M-F Distanzbolzen von oben durch die Löcher des Deckprints stecken, von unten mit Mutter sichern. Kabel durch Ausschnitt stecken, Lautsprecher mit Membran nach unten (Schutz) montieren. Lautsprecherkabel mit dem Print verbinden, auf Polarität achten. Rot ist +, Schwarz-.
 
 <img src="2S/images/top1.jpg" alt="Speaker Assembly Top" style="width: 40%"/> <img src="2S/images/top2.jpg" alt="Speaker Assembly Bottom" style="width: 32%"/>
 
 Pi am Deckprint befestigen:
-Die im Übersichtsbild rot eingekreisten Löcher verwenden, Distanzbolzen M2.5x5 M-F von unten durchstecken, oben die gedruckte Pinabdeckung auflegen und beides mit einer Mutter M2.5 sichern.
-
-<img src="2S/images/top3.jpg" alt="Pin Cover Top Print" style="width: 49%"/>
+Unten beim Pi ist dort, wo alle Bauteile drauf sind.
+Flachbandkabel für die Kamera am Pi befestigen. Dazu den schwarzen Klemmbalken bei der Kamerabuchse (siehe Beschriftung "Camera" auf dem Pi) nach oben ziehen, um Buchse zu "öffnen". Von oben in Buchse schauen und Kabel so reinstecken, dass die Kontakte des Kabels zu den Kontakten der Buchse zeigen.
+Klemmbalken reindrücken, durch leichten Zug am Flachbandkabel korrekten Sitz prüfen.
+Auf der Oberseite der PI die vier M2x5 M-F Distanzbolzen anbringen, von unten mit den Schrauben sichern. Die Gewinde der Distanzbolzen schauen nun nach oben.
+Die microSD Card in den Karten-Slot auf der vorderen kurzen Seite des Pi einstecken.
 
 Servoverlängerungskabel (Spannungsversorgung Kameraprint) auf der Unterseite des Deckpins in Anschluss 9 einstecken. Gelb ist das Signalkabel, Rot + und Braun GND. Beim Print entspricht "S"=Signal, "V"= +5V und "G"=GND
 Einstecken:
@@ -1188,14 +1190,14 @@ Einstecken:
 
 <img src="2S/images/top4.jpg" alt="Camera Cable" style="width: 49%"/>
 
-Flachbandkabel für die Kamera am Pi befestigen. Dazu den schwarzen Klemmbalken bei der Kamerabuchse (siehe Beschriftung auf dem Pi) nach oben ziehen, um Buchse zu "öffnen". Von oben in Buchse schauen und Kabel so reinstecken, dass die Kontakte des Kabels zu den Kontakten der Buchse zeigen.
-Klemmbalken reindrücken, durch leichten Zug am Flachbandkabel korrekten Sitz prüfen.
 
-Die microSD Card in den Karten-Slot auf der vorderen kurzen Seite des Pi einstecken.
 
 <img src="2S/images/pi1.jpg" alt="Camera Signal Cable" style="width: 49%"/>
 
-Den Deckprint mit der Unterseite gegen oben auf den Tisch legen, das Flachbandkabel der Kamera unter dem Pi durch den Schlitz im Deckprint führen. Den Pi mit den Anschlüssen gegen hinten auf den Deckprint legen. 90° USB Adapter in USB-Anschluss Mitte-Unten (auf dem Tisch Mitte-Oben) einstecken. Befestigungslöcher des Pi mit den Gewinden in den Distanzbolzen in Deckung bringen und mit den M2.5x6 Schrauben befestigen. Dazu muss evtl. der USB-Adapter ein wenig aus der USB Buchse gezogen werden. Der Adapter sollte im Druckteil eingepasst sein.
+Den Deckprint mit der Unterseite gegen oben auf den Tisch legen, das Flachbandkabel der Kamera unter dem Pi durch den Schlitz im Deckprint führen. Den Pi mit den Anschlüssen gegen hinten auf den Deckprint legen. 90° USB Adapter in USB-Anschluss Mitte-Oben (auf dem Tisch Mitte-Unten) einstecken. 
+Die im Übersichtsbild rot eingekreisten Löcher verwenden, Distanzbolzen M2.5x5 M-F von unten durchstecken, oben die gedruckte Pinabdeckung auflegen und beides mit einer Mutter M2.5 sichern.
+
+<img src="2S/images/top3.jpg" alt="Pin Cover Top Print" style="width: 49%"/>
 
 <img src="2S/images/pi2.jpg" alt="Pi Assembly" style="width: 49%"/>
 
@@ -1209,7 +1211,7 @@ Die ganze Deckprint-Baugruppe mit dem Pi auf die Seitenwände aufstecken. Nun wi
 
 <img src="2S/images/body-complete.jpg" alt="Kompletter Body" style="width: 49%"/>
 
-Mikrofon an einem der USB Anschlüsse einstecken
+Mikrofon von hinten gesehen am linken oberen USB einstecken.
 
 Nun kann der Roboter zum ersten Mal eingeschaltet werden! Es dauert etwa 30s, dann stellen sich die Servos in die Mittelposition. Theoretische kannst du den Robo mit BotikinsAP mit einem WLAN verbinden und schon rumfahren :-)
 
