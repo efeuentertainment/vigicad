@@ -1188,7 +1188,7 @@ Einstecken:
 | V               | 5V                        |
 | S               | 9                         |
 
-<img src="2S/images/top4.jpg" alt="Camera Cable" style="width: 49%"/>
+<img src="2S/images/top3.jpg" alt="Camera Cable" style="width: 49%"/>
 
 
 
