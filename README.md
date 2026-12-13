@@ -1197,8 +1197,6 @@ Einstecken:
 Den Deckprint mit der Unterseite gegen oben auf den Tisch legen, das Flachbandkabel der Kamera unter dem Pi durch den Schlitz im Deckprint führen. Den Pi mit den Anschlüssen gegen hinten auf den Deckprint legen. 90° USB Adapter in USB-Anschluss Mitte-Oben (auf dem Tisch Mitte-Unten) einstecken. 
 Die im Übersichtsbild rot eingekreisten Löcher verwenden, Distanzbolzen M2.5x5 M-F von unten durchstecken, oben die gedruckte Pinabdeckung auflegen und beides mit einer Mutter M2.5 sichern.
 
-<img src="2S/images/top3.jpg" alt="Pin Cover Top Print" style="width: 49%"/>
-
 <img src="2S/images/pi2.jpg" alt="Pi Assembly" style="width: 49%"/>
 
 Verbinderleiste auf die Stiftleister des Pi stecken
@@ -1220,23 +1218,25 @@ Nun kann der Roboter zum ersten Mal eingeschaltet werden! Es dauert etwa 30s, da
 Verbindest du den Roboter zum ersten Mal mit einem WLAN, muss er dessen Passwort kennen. Bei den Botkins-Sets haben wir ein Programm vorinstalliert, dass dir das Verbinden vereinfacht. Vorgehen:
 * Roboter einschalten
 * 30s warten
-* Auf einem Smartphone oder Tablet die verfügbaren WLAN suchen und nach `BotkinsAP` suchen. Das Passwort lautet `03Sessel`. Sollte das 'Vigibot Wifi' erscheinen, ist das Passwort '64robots'
-* Nun kannst du dich anmelden. Wenn du den Browser öffnest, sollte eine Seite öffnen, in der du die verfügbaren WLAN auswählen und das Passwort des gewünschten WLANS eingeben kannst.
+* Auf einem Smartphone oder Tablet die verfügbaren WLAN suchen und nach `Vigibot Wifi` suchen. Das Passwort lautet `64robots`. Sollte das `BotkinsAP` erscheinen, ist das Passwort `03Sessel`
+* Nun kannst du dich anmelden. Wenn du den Browser öffnest, sollte eine Seite öffnen, in der du die verfügbaren WLAN in deiner Umgebung auswählen und das Passwort des gewünschten WLANS eingeben kannst.
 * Hast du das erledigt, werden diese Zugangsdaten im Roboter gespeichert und stehen beim nächsten Mal im gleichen Netz wieder zur Verfügung. Das funktioniert auch mit einem Hotspot eines anderen Smartphones.
 
 <img src="2S/images/balena.jpg" alt="Balena Startseite" style="width: 49%"/>
 
-Nun kannst du dich auf Vigibot mit dem Account des Roboters einloggen und herumfahren (Dazu musst du vorher die Schritte in Kapitel 4.2 durchgeführt und den Roboter konfiguriert haben). Nach dem Einloggen musst du deinen Roboter noch auswählen, damit er von blau (Schlafmodus) zu grün (Aktiv) schaltet. 
+Nun kannst du dich auf Vigibot mit dem Account des Roboters einloggen und herumfahren (Dazu musst du vorher die Schritte in Kapitel 4.2 durchgeführt und den Roboter konfiguriert haben. Hast du das Kit von Botkins erhalten, wurde das bereits gemacht). Nach dem Einloggen musst du deinen Roboter noch auswählen, damit er von blau (Schlafmodus) zu grün (Aktiv) schaltet. Du findest deinen Roboter jeweils oben links in der Liste der Roboter.
 
 Hier die Erklärung der Standardbedienelemente:
 
 <img src="2S/images/Bedienelemente.jpg" alt="Vigibot Bedienelemente" style="width: 49%"/>
 
+Sobald der Roboter aktiv ist, schaltet sich sein Drehlicht ein und die Servos gehen in die Mittelstellung. Das hilft dir, die Greifer und Kopf Baugruppe mit den korrekten Servopositionen vorzunehmen.
+
 [⬆️ Zurück zum Inhaltsverzeichnis](#inhalt)
 
 ## 4.6 Zusammenbau Greifer und Kopf
 
-Zuerst wird die Greifer und Kopf Baugruppe zusammengesetzt. Diese wird dann in die Basis eingebaut. Danach wird der Body fertiggestellt.
+Nun wird die Greifer und Kopf Baugruppe zusammengesetzt. Diese wird dann in die Basis eingebaut.
 
 <img src="2S/images/Uebersicht-Greifer.jpg" alt="Übersicht Greiferteile" style="width: 49%"/>
 
@@ -1245,6 +1245,7 @@ Benötigtes Material aus dem Kit:
 | Stk | Benennung                                                 | Teilenummer (*tbc)                        |
 | --- | --------------------------------------------------------- | ----------------------------------------- | 
 | 1   | 3D gedruckter Kopf                                        | M2S-04A Head.step                         | 
+| 1   | 3D gedruckte Distanz zwischen Kameraprint und Kamera      | M2S-06A Camera Bracket.step               | 
 | 1   | 3D gedruckter Halter für Greifer und Kopf                 | M2S-03A Gripper Servo Bracket.step        |
 | 1   | 3D gedruckter Halter für Kopf                             | M2S-05B Head U Bracket.step               |
 | 1   | 3D gedruckter Greifarm rechts                             | M2S-08A Gripper Finger Left.step          |
@@ -1255,8 +1256,7 @@ Benötigtes Material aus dem Kit:
 | 3   | Servohörner einseitig                                     | aus Zubehör Servos                        |
 | 1   | Servohorn zweiseitig                                      | aus Zubehör Servos                        |
 | 4   | Servos                                                    | 9g                                        |
-| 4   | Schrauben für Befestigung  Kamera an Kopf                 | Kreuzschlitzschraube M2x8                 |
-| 4   | 6kt-Mutter Kunststoff für Befestigung  Kamera an Kopf     | M2                                        |
+| 4   | Schrauben für Befestigung  Kamera an Kopf                 | Kreuzschlitzschraube M2x10                |
 | 6   | Schrauben für Befestigung  Servos an Druckteilen          | Kreuzschlitzschraube M2x14                |
 | 2   | Schrauben für Befestigung Servo Kopfschütteln an Halter   | Kreuzschlitzschraube M2x5                 |
 | 2   | Schrauben für Befestigung Greifarme am Halter für Greifer | Kreuzschlitzschraube M2x12                |
@@ -1265,7 +1265,7 @@ Benötigtes Material aus dem Kit:
 Hinweis zu den Schrauben: Wir schlagen Kreuzschlitzschrauben vor, weil deren Kopfhöhe kleiner ist als bei anderen Antrieben. Aber andere Schrauben können auch verwendet werden. Auf einigen Bildern haben wir andere Schrauben verwendet.
 
 ### Kamera
-Die vier M2x8 Schrauben durch die Befestigungslöcher der Kamera stecken und von hinten mit der Kunststoff-Mutter sichern. Die Mutter dient als Distanz und elektrische Isolation. Nicht ganz festziehen, die Schraube muss sich noch drehen lassen.
+Die vier M2x10 Schrauben durch die Befestigungslöcher der Kamera stecken und von hinten das Distanzstück (M2S-06A Camera Bracket) auf die Schrauben stecken. Das Ganze beim Kameraprint einfädeln und die Schrauben im Druckteil Kopf (M2S-04A Head) anschrauben.
 Die Kamera mit den Schrauben durch den Print mit den IR LED Stecken, Kamera und LED müssen in die gleiche Richtung schauen. <br>
 
 <img src="2S/images/cam1.jpg" alt="Kamera auf Print" style="width: 49%"/> 
