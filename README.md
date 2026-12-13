@@ -1180,7 +1180,7 @@ Klemmbalken reindrücken, durch leichten Zug am Flachbandkabel korrekten Sitz pr
 Auf der Oberseite der PI die vier M2x5 M-F Distanzbolzen anbringen, von unten mit den Schrauben sichern. Die Gewinde der Distanzbolzen schauen nun nach oben.
 Die microSD Card in den Karten-Slot auf der vorderen kurzen Seite des Pi einstecken.
 
-Servoverlängerungskabel (Spannungsversorgung Kameraprint) auf der Unterseite des Deckpins in Anschluss 9 einstecken. Gelb ist das Signalkabel, Rot + und Braun GND. Beim Print entspricht "S"=Signal, "V"= +5V und "G"=GND
+Servoverlängerungskabel (Spannungsversorgung Kameraprint) auf der Unterseite des Deckpins in Anschluss 9 einstecken (im Bild ist es bei Anschluss 12 eingesteckt = alte Version). Gelb ist das Signalkabel, Rot + und Braun GND. Beim Print entspricht "S"=Signal, "V"= +5V und "G"=GND
 Einstecken:
 | Pin Kameraprint | Pin Deckprint Unterseite  | 
 | --------------- | ------------------------- | 
