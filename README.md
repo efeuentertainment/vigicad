@@ -570,7 +570,7 @@ Klicke auf der Vigibot Seite -> `Management` -> Zahnradsymbol (Hardware configur
         0
       ],
       "GAINS16": [
-        -1
+        1
       ],
       "COMMANDS8": [],
       "GAINS8": [],
@@ -600,7 +600,7 @@ Klicke auf der Vigibot Seite -> `Management` -> Zahnradsymbol (Hardware configur
         1
       ],
       "GAINS16": [
-        -1
+        1
       ],
       "COMMANDS8": [],
       "GAINS8": [],
@@ -630,7 +630,7 @@ Klicke auf der Vigibot Seite -> `Management` -> Zahnradsymbol (Hardware configur
         2
       ],
       "GAINS16": [
-        -1
+        1
       ],
       "COMMANDS8": [],
       "GAINS8": [],
@@ -660,7 +660,7 @@ Klicke auf der Vigibot Seite -> `Management` -> Zahnradsymbol (Hardware configur
         3
       ],
       "GAINS16": [
-        -1
+        1
       ],
       "COMMANDS8": [],
       "GAINS8": [],
@@ -1508,6 +1508,8 @@ Es kann ca 60 Sekunden dauern, bis wifi-connect gestartet wird.
 ## 4.9 Funktionstest
 
 Nun ist es Zeit für den finalen Check!
+
+Hinweis: bewegen sich Kopf und Greifer für dich "verkehrt" herum: Bei Vigibot einloggen im jeweiligen Roboter, auf Management klicken, dort beim entsprechenden Roboter auf das Zahnradsymbol klicken (Hardware-Konfiguration), auf die Darstellungsart (Form) Text wechseln und bei den Outputs bei den Befehlen "Turret pan", "Turret tilt", "Gripper Claw" und "Gripper tilt" den Wert "GAINS16" suchen und den Wert invertieren (-1> 1 oder 1>-1). Unten am Fenster "Check and save configuration" anwählen und es ist geschafft. 
 Teste die Funktionen des Roboters:
 
 1. Roboter auf vigibot.com sichtbar mit korrektem Namen?
