@@ -1510,6 +1510,7 @@ Es kann ca 60 Sekunden dauern, bis wifi-connect gestartet wird.
 Nun ist es Zeit für den finalen Check!
 
 Hinweis: bewegen sich Kopf und Greifer für dich "verkehrt" herum: Bei Vigibot einloggen im jeweiligen Roboter, auf Management klicken, dort beim entsprechenden Roboter auf das Zahnradsymbol klicken (Hardware-Konfiguration), auf die Darstellungsart (Form) Text wechseln und bei den Outputs bei den Befehlen "Turret pan", "Turret tilt", "Gripper Claw" und "Gripper tilt" den Wert "GAINS16" suchen und den Wert invertieren (-1> 1 oder 1>-1). Unten am Fenster "Check and save configuration" anwählen und es ist geschafft. 
+
 Teste die Funktionen des Roboters:
 
 1. Roboter auf vigibot.com sichtbar mit korrektem Namen?
@@ -1530,15 +1531,14 @@ Teste die Funktionen des Roboters:
 16. Der Greifer darf nicht „hängenbleiben“, was passieren kann, wenn die Schrauben zu weit/zu fest eingeschraubt sind. Dazu die Bewegungen ganz langsam durchführen.
 17. Bei vollständigen Kopf- und Greiferbewegungen dürfen keine Kabel gezogen werden.
 18. Verbinde dich mit Vigibot und stell die Kamera auf einen Text gerichtet scharf.
-19. Schau mit dem Smartphone auf die "Augen", die IR-LEDs. Decke den runden Helligkeitssensor ab. Stelle die Helligkeit nun mit einem winzigen Schlitzschraubendreher auf das Minimum. Auf der anderen Seite wiederholen. Das verhindert übermässigen Akkuverbrauch.
-20. Sind der Winkelstecker und der LTE/4G Stick und der Auffahrschutz montiert?
-21. Teste den Roboter mit LTE/4G Stick, bei Dunkelheit, fahre und bewege Kopf oder Greifer bei niedrigem Akkustand (ca 3,3V – 3,5V), teste, ob Abstürze auftreten.
-22. Ist die Ladebuchse des Roboters zugänglich?
-23. Lass den Akku des Roboters vollständig entladen. Die Servos können sich leicht bewegen, aber der Roboter sollte nicht von selbst fahren.
-24. Lass den Roboter eingeschaltet und schliesse bei vollständig entladenem Akku das Ladekabel an. Er sollte nicht in einer Boot-Schleife hängenbleiben.
-25. Dreht das Drehlicht, wenn du dich mit dem Roboter verbindest?
-26. Mirofon testen
-27. Sind die Aufkleber angebracht?
+19. Sind der Winkelstecker und der LTE/4G Stick montiert?
+20. Teste den Roboter mit LTE/4G Stick, bei Dunkelheit, fahre und bewege Kopf oder Greifer bei niedrigem Akkustand (ca 3,3V – 3,5V), teste, ob Abstürze auftreten.
+21. Ist die Ladebuchse des Roboters zugänglich?
+22. Lass den Akku des Roboters vollständig entladen. Die Servos können sich leicht bewegen, aber der Roboter sollte nicht von selbst fahren.
+23. Lass den Roboter eingeschaltet und schliesse bei vollständig entladenem Akku das Ladekabel an. Er sollte nicht in einer Boot-Schleife hängenbleiben.
+24. Dreht das Drehlicht, wenn du dich mit dem Roboter verbindest?
+25. Mirofon testen
+26. Sind die Aufkleber angebracht?
 
 [⬆️ Zurück zum Inhaltsverzeichnis](#inhalt)
 
@@ -1551,6 +1551,7 @@ Wenn du anhand der folgenden Tabelle keine Lösung findest, frage im Vigibot-Dis
 
 | Problem                                                                                                     | Mögliche Ursachen                                                                                                       | Lösung                                                                                                                                                                                                   | wichtig für |
 | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| Die Bewegungen des Robters sind gerade verkehrt herum                                         | Hardware-Konfig ist entsprechend programmiert                                                                        | Siehe Hinweis beim Funktionstest in Kap. 4.9                                                                                                                                                   | Nutzer      |
 | Der Roboter trennt sich sporadisch (alle paar Stunden oder Minuten)                                         | (1) Schwache Batterie (2) Schlechter 4G-Empfang                                                                         | (1) Aufladen (2) Einen anderen Standort ausprobieren                                                                                                                                                     | Nutzer      |
 | Der Roboter blinkt (visuell) und klickt (akustisch) alle paar Sekunden oder mehrmals pro Sekunde            | Schwache Batterie                                                                                                       | Roboter ausschalten und mehrere Stunden lang aufladen                                                                                                                                                    | Nutzer      |
 | Der Roboter trennt alle 5 Sekunden die Verbindung                                                           | Fehlerhafte Konfiguration von Vigibot                                                                                   | Bitten Sie Vigibot oder Botkins, die Online-Konfiguration der Roboter zu überprüfen                                                                                                                      | Nutzer      |
