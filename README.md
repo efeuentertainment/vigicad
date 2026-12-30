@@ -1354,9 +1354,10 @@ Um die Bedienung des Roboters durch die Nutzer zu vereinfachen, wird empfohlen, 
 | 2   | Startvorgang | *Startvorgang dauert 30s* | oben/unten auf dem Roboter |
 | 3   | Hinweis Betrieb | *Roboterli ist designt, um durchgehend eingesteckt und eingeschaltet zu sein.*  | oben/unten auf dem Roboter|
 | 4   | Empfang 4G Stick | *2x Blau: Empfang ok, Rot + Blau: kein Empfang* | auf dem 4G Stick |
-| 5   | Hinweis 4G Stick | *4G Stick für botkins.ch vigibot.com* | auf dem 4G Stick |
+| 5   | Hinweis 4G Stick | *4G Stick für ** NAME *** | auf dem 4G Stick |
 | 6   | Ladehinweis | *Roboter vorne rechts mit USB-C laden* | - |
 | 7   | WLAN Konfig | *Zum Verbinden mit WLAN Robo einschalten und mit Netzwerk "Vigibot WiFi Config" verbinden* | oben/unten auf dem Roboter |
+| 8   | USB Charger | *Nur dieses Ladegerät für ** NAME ** verwenden* | - |
 
 [⬆️ Zurück zum Inhaltsverzeichnis](#inhalt)
 
