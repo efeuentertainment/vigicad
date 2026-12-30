@@ -1099,6 +1099,9 @@ Klicke auf der Vigibot Seite -> `Management` -> Zahnradsymbol (Hardware configur
 
 ## 4.3 Zusammenbau Motorplatte
 
+Du findest unter folgendem Link eine PDF Anleitung zum Ausdrucken. Die Anleitung hier ist detallierter, die Bilder in der Anleitung sind besser. Am besten nutzt du beides gemeinsam.
+[Anleitung DE](2S/Montageanleitung M2SA DE v0.1.pdf)
+
 Benötigtes Material aus dem Kit:
 
 | Stk | Benennung                                                 | Teilenummer (*tbc)                                     |
